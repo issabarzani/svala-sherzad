@@ -1,0 +1,1476 @@
+{
+ "version": 1,
+ "meta": {
+  "title": {
+   "ku": "سڤالا شێرزاد — پسپۆڕی سۆشیال میدیا و ڤیدیۆگرافەر",
+   "en": "Svala Sherzad — Social Media Specialist & Videographer",
+   "ar": "سڤالا شيرزاد — أخصائية سوشيال ميديا ومصورة فيديو"
+  },
+  "description": {
+   "ku": "پۆرتفۆلیۆی سڤالا شێرزاد: براندینگ، دیزاینی سۆشیال میدیا و ڤیدیۆی بازرگانی لە هەولێر.",
+   "en": "Svala Sherzad portfolio: branding, social media design and commercial video from Erbil.",
+   "ar": "أعمال سڤالا شيرزاد: هوية بصرية وتصميم سوشيال ميديا وفيديو تجاري من أربيل."
+  },
+  "ogImage": "media/og.jpg"
+ },
+ "theme": {
+  "bg": "#0e0409",
+  "surface": "#1a0911",
+  "ink": "#f3eef1",
+  "mute": "#a8939e",
+  "accent": "#ff3370",
+  "accent2": "#7a0a3e",
+  "grain": true,
+  "cursor": true,
+  "preloader": true
+ },
+ "brand": {
+  "first": {
+   "ku": "سڤالا",
+   "en": "Svala",
+   "ar": "سڤالا"
+  },
+  "last": {
+   "ku": "شێرزاد",
+   "en": "Sherzad",
+   "ar": "شيرزاد"
+  },
+  "logo": "assets/mark-hd.png",
+  "role": {
+   "ku": "پسپۆڕی سۆشیال میدیا · دیزاینەر · ڤیدیۆگرافەر",
+   "en": "Social Media Specialist · Designer · Videographer",
+   "ar": "أخصائية سوشيال ميديا · مصممة · مصورة فيديو"
+  },
+  "lead": {
+   "ku": "لە هەولێرەوە، ناسنامەی براندەکان دەگۆڕم بۆ ناوەڕۆکی بینراو کە خەڵک ڕادەگرێت — لە پۆستی سۆشیال میدیاوە تا ڤیدیۆی بازرگانی و براندینگی تەواو.",
+   "en": "From Erbil, I turn brand identities into visual content people stop for — from social posts to commercial video and complete branding.",
+   "ar": "من أربيل، أحوّل هويات العلامات التجارية إلى محتوى بصري يلفت الانتباه — من منشورات السوشيال ميديا إلى الفيديو التجاري والهوية الكاملة."
+  },
+  "city": {
+   "ku": "هەولێر، کوردستان",
+   "en": "Erbil, Kurdistan",
+   "ar": "أربيل، كردستان"
+  }
+ },
+ "contact": {
+  "whatsapp": "9647502101881",
+  "phone": "+964 750 210 1881",
+  "email": "",
+  "instagram": "https://www.instagram.com/svala_sherzad/",
+  "behance": "https://www.behance.net/svaladesigner18",
+  "linkedin": "https://www.linkedin.com/in/svala-sherzad-366663161/",
+  "telegram": "https://t.me/svaladesign",
+  "tiktok": "",
+  "facebook": "",
+  "youtube": ""
+ },
+ "sections": {
+  "stats": true,
+  "reel": true,
+  "video": true,
+  "work": true,
+  "social": true,
+  "about": true,
+  "services": true,
+  "clients": true,
+  "contact": true
+ },
+ "hero": {
+  "shots": [
+   "assets/work/avana.webp",
+   "assets/work/radiant.webp",
+   "assets/work/vast.webp",
+   "assets/work/marmi.webp",
+   "assets/work/baklava-inn.webp",
+   "assets/work/ibrahim-phone.webp",
+   "assets/work/shovash.webp",
+   "assets/work/sina.webp"
+  ]
+ },
+ "stats": [
+  {
+   "value": "18",
+   "label": {
+    "ku": "کەیس ستادی",
+    "en": "case studies",
+    "ar": "دراسة حالة"
+   }
+  },
+  {
+   "value": "23",
+   "label": {
+    "ku": "ڤیدیۆی کڵاینت",
+    "en": "client videos",
+    "ar": "فيديو للعملاء"
+   }
+  },
+  {
+   "value": "69",
+   "label": {
+    "ku": "دیزاینی سۆشیال میدیا",
+    "en": "social media designs",
+    "ar": "تصميم سوشيال ميديا"
+   }
+  },
+  {
+   "value": "2020",
+   "label": {
+    "ku": "ساڵی دەستپێکردنی کار",
+    "en": "started working with brands",
+    "ar": "سنة بدء العمل"
+   }
+  }
+ ],
+ "videos": [
+  {
+   "id": "baklava-inn-19",
+   "client": "Baklava Inn",
+   "title": {
+    "ku": "ڤیدیۆی 1",
+    "en": "Video 1",
+    "ar": "فيديو 1"
+   },
+   "src": "media/v/baklava-inn-19.mp4",
+   "poster": "media/v/baklava-inn-19.webp",
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "baklava-inn-28",
+   "client": "Baklava Inn",
+   "title": {
+    "ku": "ڤیدیۆی 2",
+    "en": "Video 2",
+    "ar": "فيديو 2"
+   },
+   "src": "media/v/baklava-inn-28.mp4",
+   "poster": "media/v/baklava-inn-28.webp",
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "baklava-inn-3a",
+   "client": "Baklava Inn",
+   "title": {
+    "ku": "ڤیدیۆی 3",
+    "en": "Video 3",
+    "ar": "فيديو 3"
+   },
+   "src": "media/v/baklava-inn-3a.mp4",
+   "poster": "media/v/baklava-inn-3a.webp",
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "baklava-inn-4a",
+   "client": "Baklava Inn",
+   "title": {
+    "ku": "ڤیدیۆی 4",
+    "en": "Video 4",
+    "ar": "فيديو 4"
+   },
+   "src": "media/v/baklava-inn-4a.mp4",
+   "poster": "media/v/baklava-inn-4a.webp",
+   "featured": true,
+   "show": true
+  },
+  {
+   "id": "eversol-1-oct-eversol",
+   "client": "EverSol",
+   "title": {
+    "ku": "ڤیدیۆی 1",
+    "en": "Video 1",
+    "ar": "فيديو 1"
+   },
+   "src": "media/v/eversol-1-oct-eversol.mp4",
+   "poster": "media/v/eversol-1-oct-eversol.webp",
+   "featured": true,
+   "show": true
+  },
+  {
+   "id": "devos-1a",
+   "client": "Devos Kitchen",
+   "title": {
+    "ku": "ڤیدیۆی 1",
+    "en": "Video 1",
+    "ar": "فيديو 1"
+   },
+   "src": "media/v/devos-1a.mp4",
+   "poster": "media/v/devos-1a.webp",
+   "featured": true,
+   "show": true
+  },
+  {
+   "id": "devos-2",
+   "client": "Devos Kitchen",
+   "title": {
+    "ku": "ڤیدیۆی 2",
+    "en": "Video 2",
+    "ar": "فيديو 2"
+   },
+   "src": "media/v/devos-2.mp4",
+   "poster": "media/v/devos-2.webp",
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "devos-3a",
+   "client": "Devos Kitchen",
+   "title": {
+    "ku": "ڤیدیۆی 3",
+    "en": "Video 3",
+    "ar": "فيديو 3"
+   },
+   "src": "media/v/devos-3a.mp4",
+   "poster": "media/v/devos-3a.webp",
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "antepli-2",
+   "client": "Antepli Künefe",
+   "title": {
+    "ku": "ڤیدیۆی 1",
+    "en": "Video 1",
+    "ar": "فيديو 1"
+   },
+   "src": "media/v/antepli-2.mp4",
+   "poster": "media/v/antepli-2.webp",
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "antepli-4a",
+   "client": "Antepli Künefe",
+   "title": {
+    "ku": "ڤیدیۆی 2",
+    "en": "Video 2",
+    "ar": "فيديو 2"
+   },
+   "src": "media/v/antepli-4a.mp4",
+   "poster": "media/v/antepli-4a.webp",
+   "featured": true,
+   "show": true
+  },
+  {
+   "id": "antepli-5a",
+   "client": "Antepli Künefe",
+   "title": {
+    "ku": "ڤیدیۆی 3",
+    "en": "Video 3",
+    "ar": "فيديو 3"
+   },
+   "src": "media/v/antepli-5a.mp4",
+   "poster": "media/v/antepli-5a.webp",
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "moroco-1-oct-moroco",
+   "client": "Morocco",
+   "title": {
+    "ku": "ڤیدیۆی 1",
+    "en": "Video 1",
+    "ar": "فيديو 1"
+   },
+   "src": "media/v/moroco-1-oct-moroco.mp4",
+   "poster": "media/v/moroco-1-oct-moroco.webp",
+   "featured": true,
+   "show": true
+  },
+  {
+   "id": "moroco-moroco-2-oct",
+   "client": "Morocco",
+   "title": {
+    "ku": "ڤیدیۆی 2",
+    "en": "Video 2",
+    "ar": "فيديو 2"
+   },
+   "src": "media/v/moroco-moroco-2-oct.mp4",
+   "poster": "media/v/moroco-moroco-2-oct.webp",
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "moroco-moroco-sep-4",
+   "client": "Morocco",
+   "title": {
+    "ku": "ڤیدیۆی 3",
+    "en": "Video 3",
+    "ar": "فيديو 3"
+   },
+   "src": "media/v/moroco-moroco-sep-4.mp4",
+   "poster": "media/v/moroco-moroco-sep-4.webp",
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "m-power-1",
+   "client": "M Power Gym",
+   "title": {
+    "ku": "ڤیدیۆی 1",
+    "en": "Video 1",
+    "ar": "فيديو 1"
+   },
+   "src": "media/v/m-power-1.mp4",
+   "poster": "media/v/m-power-1.webp",
+   "featured": true,
+   "show": true
+  },
+  {
+   "id": "m-power-video-16730",
+   "client": "M Power Gym",
+   "title": {
+    "ku": "ڤیدیۆی 2",
+    "en": "Video 2",
+    "ar": "فيديو 2"
+   },
+   "src": "media/v/m-power-video-16730.mp4",
+   "poster": "media/v/m-power-video-16730.webp",
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "best-climate-1b",
+   "client": "Best Climate",
+   "title": {
+    "ku": "ڤیدیۆی 1",
+    "en": "Video 1",
+    "ar": "فيديو 1"
+   },
+   "src": "media/v/best-climate-1b.mp4",
+   "poster": "media/v/best-climate-1b.webp",
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "best-climate-2a",
+   "client": "Best Climate",
+   "title": {
+    "ku": "ڤیدیۆی 2",
+    "en": "Video 2",
+    "ar": "فيديو 2"
+   },
+   "src": "media/v/best-climate-2a.mp4",
+   "poster": "media/v/best-climate-2a.webp",
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "adala-1-beauty-clinic-oct-a",
+   "client": "Adala Beauty Clinic",
+   "title": {
+    "ku": "ڤیدیۆی 1",
+    "en": "Video 1",
+    "ar": "فيديو 1"
+   },
+   "src": "media/v/adala-1-beauty-clinic-oct-a.mp4",
+   "poster": "media/v/adala-1-beauty-clinic-oct-a.webp",
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "ido-1-final",
+   "client": "IDO",
+   "title": {
+    "ku": "ڤیدیۆی 1",
+    "en": "Video 1",
+    "ar": "فيديو 1"
+   },
+   "src": "media/v/ido-1-final.mp4",
+   "poster": "media/v/ido-1-final.webp",
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "ido-2",
+   "client": "IDO",
+   "title": {
+    "ku": "ڤیدیۆی 2",
+    "en": "Video 2",
+    "ar": "فيديو 2"
+   },
+   "src": "media/v/ido-2.mp4",
+   "poster": "media/v/ido-2.webp",
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "ido-3",
+   "client": "IDO",
+   "title": {
+    "ku": "ڤیدیۆی 3",
+    "en": "Video 3",
+    "ar": "فيديو 3"
+   },
+   "src": "media/v/ido-3.mp4",
+   "poster": "media/v/ido-3.webp",
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "espresso-iraq-video-33894",
+   "client": "Espresso Iraq",
+   "title": {
+    "ku": "ڤیدیۆی 1",
+    "en": "Video 1",
+    "ar": "فيديو 1"
+   },
+   "src": "media/v/espresso-iraq-video-33894.mp4",
+   "poster": "media/v/espresso-iraq-video-33894.webp",
+   "featured": false,
+   "show": true
+  }
+ ],
+ "projects": [
+  {
+   "id": "avana",
+   "title": "Avana",
+   "cat": "b",
+   "desc": {
+    "ku": "براندینگی چێشتخانە",
+    "en": "Restaurant branding",
+    "ar": "هوية مطعم"
+   },
+   "cover": "assets/work/avana.webp",
+   "full": "assets/full/avana.webp",
+   "show": true
+  },
+  {
+   "id": "baklava-inn",
+   "title": "Baklava Inn",
+   "cat": "b",
+   "desc": {
+    "ku": "براند و کەمپەین",
+    "en": "Brand & campaign",
+    "ar": "هوية وحملة"
+   },
+   "cover": "assets/work/baklava-inn.webp",
+   "full": "assets/full/baklava-inn.webp",
+   "show": true
+  },
+  {
+   "id": "radiant",
+   "title": "Radiant",
+   "cat": "b",
+   "desc": {
+    "ku": "براندینگی کافێ و نانەواخانە",
+    "en": "Café & bakery branding",
+    "ar": "هوية مقهى ومخبز"
+   },
+   "cover": "assets/work/radiant.webp",
+   "full": "assets/full/radiant.webp",
+   "show": true
+  },
+  {
+   "id": "baghy-shaqlawa",
+   "title": "Baghy Shaqlawa",
+   "cat": "s",
+   "desc": {
+    "ku": "سۆشیال میدیا · خانووبەرە",
+    "en": "Social media · Real estate",
+    "ar": "سوشيال ميديا · عقارات"
+   },
+   "cover": "assets/work/baghy-shaqlawa.webp",
+   "full": "assets/full/baghy-shaqlawa.webp",
+   "show": true
+  },
+  {
+   "id": "vast",
+   "title": "Vast Agency",
+   "cat": "b",
+   "desc": {
+    "ku": "ناسنامەی ئاژانس",
+    "en": "Agency identity",
+    "ar": "هوية وكالة"
+   },
+   "cover": "assets/work/vast.webp",
+   "full": "assets/full/vast.webp",
+   "show": true
+  },
+  {
+   "id": "sina",
+   "title": "Restaurant Sina",
+   "cat": "s",
+   "desc": {
+    "ku": "سۆشیال میدیا · چێشتخانە",
+    "en": "Social media · Restaurant",
+    "ar": "سوشيال ميديا · مطعم"
+   },
+   "cover": "assets/work/sina.webp",
+   "full": "assets/full/sina.webp",
+   "show": true
+  },
+  {
+   "id": "marmi",
+   "title": "Marmi",
+   "cat": "b",
+   "desc": {
+    "ku": "لۆگۆ و ناسنامەی بینراو",
+    "en": "Logo & visual identity",
+    "ar": "شعار وهوية بصرية"
+   },
+   "cover": "assets/work/marmi.webp",
+   "full": "assets/full/marmi.webp",
+   "show": true
+  },
+  {
+   "id": "hadan",
+   "title": "Hadan Real Estate",
+   "cat": "s",
+   "desc": {
+    "ku": "سۆشیال میدیا · خانووبەرە",
+    "en": "Social media · Real estate",
+    "ar": "سوشيال ميديا · عقارات"
+   },
+   "cover": "assets/work/hadan.webp",
+   "full": "assets/full/hadan.webp",
+   "show": true
+  },
+  {
+   "id": "amazon",
+   "title": "Amazon Café",
+   "cat": "s",
+   "desc": {
+    "ku": "ناوەڕۆکی سۆشیال میدیا",
+    "en": "Social media content",
+    "ar": "محتوى سوشيال ميديا"
+   },
+   "cover": "assets/work/amazon.webp",
+   "full": "assets/full/amazon.webp",
+   "show": true
+  },
+  {
+   "id": "ibrahim-phone",
+   "title": "Ibrahim Phone",
+   "cat": "b",
+   "desc": {
+    "ku": "براندینگی فرۆشگا",
+    "en": "Retail branding",
+    "ar": "هوية متجر"
+   },
+   "cover": "assets/work/ibrahim-phone.webp",
+   "full": "assets/full/ibrahim-phone.webp",
+   "show": true
+  },
+  {
+   "id": "hella",
+   "title": "Hella Agency",
+   "cat": "s",
+   "desc": {
+    "ku": "سۆشیال میدیا · ئاژانس",
+    "en": "Social media · Agency",
+    "ar": "سوشيال ميديا · وكالة"
+   },
+   "cover": "assets/work/hella.webp",
+   "full": "assets/full/hella.webp",
+   "show": true
+  },
+  {
+   "id": "iqraa",
+   "title": "Iqraa",
+   "cat": "p",
+   "desc": {
+    "ku": "دیزاینی کتێب",
+    "en": "Book design",
+    "ar": "تصميم كتاب"
+   },
+   "cover": "assets/work/iqraa.webp",
+   "full": "assets/full/iqraa.webp",
+   "show": true
+  },
+  {
+   "id": "shovash",
+   "title": "Shovash",
+   "cat": "b",
+   "desc": {
+    "ku": "لۆگۆ و براندینگ",
+    "en": "Logo & branding",
+    "ar": "شعار وهوية"
+   },
+   "cover": "assets/work/shovash.webp",
+   "full": "assets/full/shovash.webp",
+   "show": true
+  },
+  {
+   "id": "rekar",
+   "title": "Rekar Real Estate",
+   "cat": "s",
+   "desc": {
+    "ku": "سۆشیال میدیا · خانووبەرە",
+    "en": "Social media · Real estate",
+    "ar": "سوشيال ميديا · عقارات"
+   },
+   "cover": "assets/work/rekar.webp",
+   "full": "assets/full/rekar.webp",
+   "show": true
+  },
+  {
+   "id": "khwenari-kara",
+   "title": "Khwenari Kara",
+   "cat": "s",
+   "desc": {
+    "ku": "سۆشیال میدیا · ٢٠٢١–٢٠٢٢",
+    "en": "Social media · 2021–22",
+    "ar": "سوشيال ميديا · ٢٠٢١–٢٠٢٢"
+   },
+   "cover": "assets/work/khwenari-kara.webp",
+   "full": "assets/full/khwenari-kara.webp",
+   "show": true
+  },
+  {
+   "id": "al-delal",
+   "title": "Al Delal",
+   "cat": "s",
+   "desc": {
+    "ku": "سۆشیال میدیا · خزمەتگوزاری ئۆتۆمبێل",
+    "en": "Social media · Car services",
+    "ar": "سوشيال ميديا · خدمات سيارات"
+   },
+   "cover": "assets/work/al-delal.webp",
+   "full": "assets/full/al-delal.webp",
+   "show": true
+  },
+  {
+   "id": "fm-pzishki",
+   "title": "FM Pzishki",
+   "cat": "s",
+   "desc": {
+    "ku": "سۆشیال میدیا · تەندروستی",
+    "en": "Social media · Health",
+    "ar": "سوشيال ميديا · صحة"
+   },
+   "cover": "assets/work/fm-pzishki.webp",
+   "full": "assets/full/fm-pzishki.webp",
+   "show": true
+  },
+  {
+   "id": "behnoosh",
+   "title": "Behnoosh Printing",
+   "cat": "s",
+   "desc": {
+    "ku": "سۆشیال میدیا · چاپخانە",
+    "en": "Social media · Print house",
+    "ar": "سوشيال ميديا · مطبعة"
+   },
+   "cover": "assets/work/behnoosh.webp",
+   "full": "assets/full/behnoosh.webp",
+   "show": true
+  }
+ ],
+ "social": [
+  {
+   "id": "baklava-inn",
+   "brand": "Baklava Inn",
+   "desc": {
+    "ku": "پۆستی خواردنەوە و شیرینی",
+    "en": "Drinks & sweets posts",
+    "ar": "منشورات المشروبات والحلويات"
+   },
+   "show": true,
+   "images": [
+    {
+     "src": "media/d/baklava-inn/1.webp",
+     "thumb": "media/d/baklava-inn/1-s.webp"
+    },
+    {
+     "src": "media/d/baklava-inn/2.webp",
+     "thumb": "media/d/baklava-inn/2-s.webp"
+    },
+    {
+     "src": "media/d/baklava-inn/3.webp",
+     "thumb": "media/d/baklava-inn/3-s.webp"
+    },
+    {
+     "src": "media/d/baklava-inn/4.webp",
+     "thumb": "media/d/baklava-inn/4-s.webp"
+    },
+    {
+     "src": "media/d/baklava-inn/5.webp",
+     "thumb": "media/d/baklava-inn/5-s.webp"
+    },
+    {
+     "src": "media/d/baklava-inn/6.webp",
+     "thumb": "media/d/baklava-inn/6-s.webp"
+    }
+   ]
+  },
+  {
+   "id": "beauty-bounty",
+   "brand": "Beauty Bounty",
+   "desc": {
+    "ku": "کەمپەینی سەنتەری جوانکاری",
+    "en": "Beauty center campaign",
+    "ar": "حملة مركز تجميل"
+   },
+   "show": true,
+   "images": [
+    {
+     "src": "media/d/beauty-bounty/1.webp",
+     "thumb": "media/d/beauty-bounty/1-s.webp"
+    },
+    {
+     "src": "media/d/beauty-bounty/2.webp",
+     "thumb": "media/d/beauty-bounty/2-s.webp"
+    },
+    {
+     "src": "media/d/beauty-bounty/3.webp",
+     "thumb": "media/d/beauty-bounty/3-s.webp"
+    },
+    {
+     "src": "media/d/beauty-bounty/4.webp",
+     "thumb": "media/d/beauty-bounty/4-s.webp"
+    },
+    {
+     "src": "media/d/beauty-bounty/5.webp",
+     "thumb": "media/d/beauty-bounty/5-s.webp"
+    },
+    {
+     "src": "media/d/beauty-bounty/6.webp",
+     "thumb": "media/d/beauty-bounty/6-s.webp"
+    },
+    {
+     "src": "media/d/beauty-bounty/7.webp",
+     "thumb": "media/d/beauty-bounty/7-s.webp"
+    },
+    {
+     "src": "media/d/beauty-bounty/8.webp",
+     "thumb": "media/d/beauty-bounty/8-s.webp"
+    },
+    {
+     "src": "media/d/beauty-bounty/9.webp",
+     "thumb": "media/d/beauty-bounty/9-s.webp"
+    },
+    {
+     "src": "media/d/beauty-bounty/10.webp",
+     "thumb": "media/d/beauty-bounty/10-s.webp"
+    },
+    {
+     "src": "media/d/beauty-bounty/11.webp",
+     "thumb": "media/d/beauty-bounty/11-s.webp"
+    },
+    {
+     "src": "media/d/beauty-bounty/12.webp",
+     "thumb": "media/d/beauty-bounty/12-s.webp"
+    },
+    {
+     "src": "media/d/beauty-bounty/13.webp",
+     "thumb": "media/d/beauty-bounty/13-s.webp"
+    },
+    {
+     "src": "media/d/beauty-bounty/14.webp",
+     "thumb": "media/d/beauty-bounty/14-s.webp"
+    },
+    {
+     "src": "media/d/beauty-bounty/15.webp",
+     "thumb": "media/d/beauty-bounty/15-s.webp"
+    },
+    {
+     "src": "media/d/beauty-bounty/16.webp",
+     "thumb": "media/d/beauty-bounty/16-s.webp"
+    },
+    {
+     "src": "media/d/beauty-bounty/17.webp",
+     "thumb": "media/d/beauty-bounty/17-s.webp"
+    }
+   ]
+  },
+  {
+   "id": "lotus",
+   "brand": "LOTUS Beauty Center",
+   "desc": {
+    "ku": "ئۆفەر و خزمەتگوزارییەکانی جوانکاری",
+    "en": "Beauty offers & services",
+    "ar": "عروض وخدمات التجميل"
+   },
+   "show": true,
+   "images": [
+    {
+     "src": "media/d/lotus/1.webp",
+     "thumb": "media/d/lotus/1-s.webp"
+    },
+    {
+     "src": "media/d/lotus/2.webp",
+     "thumb": "media/d/lotus/2-s.webp"
+    },
+    {
+     "src": "media/d/lotus/3.webp",
+     "thumb": "media/d/lotus/3-s.webp"
+    },
+    {
+     "src": "media/d/lotus/4.webp",
+     "thumb": "media/d/lotus/4-s.webp"
+    },
+    {
+     "src": "media/d/lotus/5.webp",
+     "thumb": "media/d/lotus/5-s.webp"
+    },
+    {
+     "src": "media/d/lotus/6.webp",
+     "thumb": "media/d/lotus/6-s.webp"
+    },
+    {
+     "src": "media/d/lotus/7.webp",
+     "thumb": "media/d/lotus/7-s.webp"
+    },
+    {
+     "src": "media/d/lotus/8.webp",
+     "thumb": "media/d/lotus/8-s.webp"
+    }
+   ]
+  },
+  {
+   "id": "bibars",
+   "brand": "Bibars",
+   "desc": {
+    "ku": "بۆن و ئامێری بۆنکردن",
+    "en": "Scents & diffusers",
+    "ar": "العطور وأجهزة التعطير"
+   },
+   "show": true,
+   "images": [
+    {
+     "src": "media/d/bibars/1.webp",
+     "thumb": "media/d/bibars/1-s.webp"
+    },
+    {
+     "src": "media/d/bibars/2.webp",
+     "thumb": "media/d/bibars/2-s.webp"
+    },
+    {
+     "src": "media/d/bibars/3.webp",
+     "thumb": "media/d/bibars/3-s.webp"
+    },
+    {
+     "src": "media/d/bibars/4.webp",
+     "thumb": "media/d/bibars/4-s.webp"
+    },
+    {
+     "src": "media/d/bibars/5.webp",
+     "thumb": "media/d/bibars/5-s.webp"
+    },
+    {
+     "src": "media/d/bibars/6.webp",
+     "thumb": "media/d/bibars/6-s.webp"
+    },
+    {
+     "src": "media/d/bibars/7.webp",
+     "thumb": "media/d/bibars/7-s.webp"
+    },
+    {
+     "src": "media/d/bibars/8.webp",
+     "thumb": "media/d/bibars/8-s.webp"
+    }
+   ]
+  },
+  {
+   "id": "sarwaran",
+   "brand": "Sarwaran Beauty Center",
+   "desc": {
+    "ku": "زنجیرە پۆستی سۆشیال میدیا",
+    "en": "Social media series",
+    "ar": "سلسلة منشورات"
+   },
+   "show": true,
+   "images": [
+    {
+     "src": "media/d/sarwaran/1.webp",
+     "thumb": "media/d/sarwaran/1-s.webp"
+    },
+    {
+     "src": "media/d/sarwaran/2.webp",
+     "thumb": "media/d/sarwaran/2-s.webp"
+    },
+    {
+     "src": "media/d/sarwaran/3.webp",
+     "thumb": "media/d/sarwaran/3-s.webp"
+    },
+    {
+     "src": "media/d/sarwaran/4.webp",
+     "thumb": "media/d/sarwaran/4-s.webp"
+    },
+    {
+     "src": "media/d/sarwaran/5.webp",
+     "thumb": "media/d/sarwaran/5-s.webp"
+    },
+    {
+     "src": "media/d/sarwaran/6.webp",
+     "thumb": "media/d/sarwaran/6-s.webp"
+    },
+    {
+     "src": "media/d/sarwaran/7.webp",
+     "thumb": "media/d/sarwaran/7-s.webp"
+    },
+    {
+     "src": "media/d/sarwaran/8.webp",
+     "thumb": "media/d/sarwaran/8-s.webp"
+    },
+    {
+     "src": "media/d/sarwaran/9.webp",
+     "thumb": "media/d/sarwaran/9-s.webp"
+    },
+    {
+     "src": "media/d/sarwaran/10.webp",
+     "thumb": "media/d/sarwaran/10-s.webp"
+    },
+    {
+     "src": "media/d/sarwaran/11.webp",
+     "thumb": "media/d/sarwaran/11-s.webp"
+    },
+    {
+     "src": "media/d/sarwaran/12.webp",
+     "thumb": "media/d/sarwaran/12-s.webp"
+    },
+    {
+     "src": "media/d/sarwaran/13.webp",
+     "thumb": "media/d/sarwaran/13-s.webp"
+    },
+    {
+     "src": "media/d/sarwaran/14.webp",
+     "thumb": "media/d/sarwaran/14-s.webp"
+    },
+    {
+     "src": "media/d/sarwaran/15.webp",
+     "thumb": "media/d/sarwaran/15-s.webp"
+    },
+    {
+     "src": "media/d/sarwaran/16.webp",
+     "thumb": "media/d/sarwaran/16-s.webp"
+    },
+    {
+     "src": "media/d/sarwaran/17.webp",
+     "thumb": "media/d/sarwaran/17-s.webp"
+    },
+    {
+     "src": "media/d/sarwaran/18.webp",
+     "thumb": "media/d/sarwaran/18-s.webp"
+    }
+   ]
+  },
+  {
+   "id": "tabib",
+   "brand": "Tabib",
+   "desc": {
+    "ku": "زنجیرە پۆستی سۆشیال میدیا",
+    "en": "Social media series",
+    "ar": "سلسلة منشورات"
+   },
+   "show": true,
+   "images": [
+    {
+     "src": "media/d/tabib/1.webp",
+     "thumb": "media/d/tabib/1-s.webp"
+    },
+    {
+     "src": "media/d/tabib/2.webp",
+     "thumb": "media/d/tabib/2-s.webp"
+    },
+    {
+     "src": "media/d/tabib/3.webp",
+     "thumb": "media/d/tabib/3-s.webp"
+    },
+    {
+     "src": "media/d/tabib/4.webp",
+     "thumb": "media/d/tabib/4-s.webp"
+    },
+    {
+     "src": "media/d/tabib/5.webp",
+     "thumb": "media/d/tabib/5-s.webp"
+    },
+    {
+     "src": "media/d/tabib/6.webp",
+     "thumb": "media/d/tabib/6-s.webp"
+    },
+    {
+     "src": "media/d/tabib/7.webp",
+     "thumb": "media/d/tabib/7-s.webp"
+    },
+    {
+     "src": "media/d/tabib/8.webp",
+     "thumb": "media/d/tabib/8-s.webp"
+    },
+    {
+     "src": "media/d/tabib/9.webp",
+     "thumb": "media/d/tabib/9-s.webp"
+    },
+    {
+     "src": "media/d/tabib/10.webp",
+     "thumb": "media/d/tabib/10-s.webp"
+    },
+    {
+     "src": "media/d/tabib/11.webp",
+     "thumb": "media/d/tabib/11-s.webp"
+    },
+    {
+     "src": "media/d/tabib/12.webp",
+     "thumb": "media/d/tabib/12-s.webp"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "bio1": {
+   "ku": "من ڤیدیۆگرافەر و مۆنتاژکارێکی بەپەرۆشم لە هەولێر، عێراق، بە حەزێکی بەهێزەوە بۆ گێڕانەوەی چیرۆک بە وێنە، داهێنان و بەرهەمهێنانی ناوەڕۆکی سینەمایی.",
+   "en": "I am a passionate Videographer and Video Editor based in Erbil, Iraq, with a strong interest in visual storytelling, creativity, and cinematic content production.",
+   "ar": "أنا مصورة فيديو ومونتيرة شغوفة مقيمة في أربيل، العراق، ولدي اهتمام كبير بالسرد البصري والإبداع وإنتاج المحتوى السينمائي."
+  },
+  "bio2": {
+   "ku": "پسپۆڕم لە دروستکردنی ڤیدیۆی بازرگانی، ناوەڕۆکی ڕیکلامی و ئەزموونی بینراو کە یارمەتی براندەکان دەدەن ناسنامەی خۆیان بگەیەنن و پەیوەندی لەگەڵ بینەرەکانیان دروست بکەن. ڕێبازەکەم تێکەڵەیەکە لە دیدی داهێنەرانە، وردبینی و هەستێکی بەهێزی جوانکاری بۆ گەیاندنی ئەنجامی بەرز.",
+   "en": "I specialize in creating commercial videos, promotional content, and visual experiences that help brands communicate their identity and connect with their audiences. My approach combines creative vision, attention to detail, and a strong sense of visual aesthetics to deliver high-quality results.",
+   "ar": "أتخصص في إنتاج الفيديوهات التجارية والمحتوى الترويجي والتجارب البصرية التي تساعد العلامات على إيصال هويتها والتواصل مع جمهورها. يجمع أسلوبي بين الرؤية الإبداعية والاهتمام بالتفاصيل والحس الجمالي لتقديم نتائج عالية الجودة."
+  },
+  "photo": "",
+  "languages": [
+   {
+    "name": {
+     "ku": "کوردی",
+     "en": "Kurdish",
+     "ar": "الكردية"
+    },
+    "level": {
+     "ku": "زمانی دایک",
+     "en": "Native",
+     "ar": "اللغة الأم"
+    },
+    "pct": 100
+   },
+   {
+    "name": {
+     "ku": "ئینگلیزی",
+     "en": "English",
+     "ar": "الإنجليزية"
+    },
+    "level": {
+     "ku": "باش",
+     "en": "Good",
+     "ar": "جيد"
+    },
+    "pct": 78
+   },
+   {
+    "name": {
+     "ku": "عەرەبی",
+     "en": "Arabic",
+     "ar": "العربية"
+    },
+    "level": {
+     "ku": "باش",
+     "en": "Good",
+     "ar": "جيد"
+    },
+    "pct": 78
+   }
+  ]
+ },
+ "services": [
+  {
+   "icon": "M4 5h16v11H4zM8 20h8M12 16v4",
+   "title": {
+    "ku": "بەڕێوەبردنی سۆشیال میدیا",
+    "en": "Social media management",
+    "ar": "إدارة السوشيال ميديا"
+   },
+   "text": {
+    "ku": "پلانی ناوەڕۆک، بڵاوکردنەوە و گەشەپێدانی هەژمارەکانت بە شێوەیەکی ڕێکخراو.",
+    "en": "Content planning, publishing and steady growth for your brand accounts.",
+    "ar": "تخطيط المحتوى والنشر والنمو المنتظم لحسابات علامتك."
+   }
+  },
+  {
+   "icon": "M4 4h16v16H4zM4 15l5-5 4 4 3-3 4 4",
+   "title": {
+    "ku": "دیزاینی پۆست و ناوەڕۆک",
+    "en": "Post & content design",
+    "ar": "تصميم المنشورات والمحتوى"
+   },
+   "text": {
+    "ku": "پۆست، ستۆری و کەمپەینی بینراو کە لەگەڵ ناسنامەی براندەکەت دەگونجێن.",
+    "en": "Posts, stories and campaign visuals that stay true to your identity.",
+    "ar": "منشورات وستوريات وحملات بصرية متناسقة مع هويتك."
+   }
+  },
+  {
+   "icon": "M12 3l8 4.5v9L12 21l-8-4.5v-9zM12 12l8-4.5M12 12v9M12 12 4 7.5",
+   "title": {
+    "ku": "ناسنامەی براند",
+    "en": "Brand identity",
+    "ar": "الهوية التجارية"
+   },
+   "text": {
+    "ku": "لۆگۆ، ڕەنگ، فۆنت و ڕێنمایی براند بۆ دەستپێکێکی بەهێز.",
+    "en": "Logo, colour, type and guidelines for a strong start.",
+    "ar": "شعار وألوان وخطوط ودليل هوية لانطلاقة قوية."
+   }
+  },
+  {
+   "icon": "M3 7h12v10H3zM15 10l6-3v10l-6-3",
+   "title": {
+    "ku": "ڤیدیۆی بازرگانی",
+    "en": "Commercial videography",
+    "ar": "تصوير فيديو تجاري"
+   },
+   "text": {
+    "ku": "وێنەگرتنی ڤیدیۆی ڕیکلامی و ناساندنی بەرهەم بە شێوازی سینەمایی.",
+    "en": "Promotional and product films shot with a cinematic eye.",
+    "ar": "أفلام ترويجية وإعلانية بلمسة سينمائية."
+   }
+  },
+  {
+   "icon": "M4 6h16M4 12h16M4 18h16M8 4v4M15 10v4M11 16v4",
+   "title": {
+    "ku": "مۆنتاژی ڤیدیۆ",
+    "en": "Video editing",
+    "ar": "مونتاج الفيديو"
+   },
+   "text": {
+    "ku": "مۆنتاژ، ڕەنگ و دەنگ بۆ ڕیڵز و ڤیدیۆی کورت و درێژ.",
+    "en": "Cutting, colour and sound for reels and long-form video.",
+    "ar": "مونتاج وتلوين وصوت للريلز والفيديوهات الطويلة."
+   }
+  },
+  {
+   "icon": "M3 11l15-6v14L3 13zM7 13l1 6h3l-1-5",
+   "title": {
+    "ku": "کەمپەینی ڕیکلامی",
+    "en": "Promotional campaigns",
+    "ar": "حملات ترويجية"
+   },
+   "text": {
+    "ku": "بیرۆکە و جێبەجێکردنی کەمپەین بۆ کردنەوە، وەرز و ئۆفەرەکان.",
+    "en": "Ideas and execution for launches, seasons and offers.",
+    "ar": "أفكار وتنفيذ حملات للافتتاحات والمواسم والعروض."
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": {
+    "ku": "گوێگرتن",
+    "en": "Listen",
+    "ar": "الاستماع"
+   },
+   "text": {
+    "ku": "ناسینی براند، ئامانج و بینەرەکانت.",
+    "en": "Your brand, goals and audience.",
+    "ar": "علامتك وأهدافك وجمهورك."
+   }
+  },
+  {
+   "title": {
+    "ku": "بیرۆکە",
+    "en": "Concept",
+    "ar": "الفكرة"
+   },
+   "text": {
+    "ku": "دیدی بینراو و پلانی ناوەڕۆک.",
+    "en": "Visual direction and a content plan.",
+    "ar": "اتجاه بصري وخطة محتوى."
+   }
+  },
+  {
+   "title": {
+    "ku": "بەرهەمهێنان",
+    "en": "Produce",
+    "ar": "الإنتاج"
+   },
+   "text": {
+    "ku": "دیزاین، وێنەگرتن و مۆنتاژ.",
+    "en": "Design, shooting and editing.",
+    "ar": "تصميم وتصوير ومونتاج."
+   }
+  },
+  {
+   "title": {
+    "ku": "بڵاوکردنەوە",
+    "en": "Launch",
+    "ar": "الإطلاق"
+   },
+   "text": {
+    "ku": "بڵاوکردنەوە و پێوانەکردنی ئەنجام.",
+    "en": "Publishing and measuring results.",
+    "ar": "النشر وقياس النتائج."
+   }
+  }
+ ],
+ "clients": [
+  "Adala Beauty Clinic",
+  "Al Delal",
+  "Amazon Café",
+  "Antepli Künefe",
+  "Avana",
+  "Baghy Shaqlawa",
+  "Baklava Inn",
+  "Beauty Bounty",
+  "Behnoosh Printing",
+  "Best Climate",
+  "Bibars",
+  "Devos Kitchen",
+  "Espresso Iraq",
+  "EverSol",
+  "FM Pzishki",
+  "Hadan Real Estate",
+  "Hella Agency",
+  "Ibrahim Phone",
+  "IDO",
+  "Iqraa",
+  "Khwenari Kara",
+  "LOTUS Beauty Center",
+  "M Power Gym",
+  "Marmi",
+  "Morocco",
+  "Radiant",
+  "Rekar Real Estate",
+  "Restaurant Sina",
+  "Sarwaran Beauty Center",
+  "Shovash",
+  "Tabib",
+  "Vast Agency"
+ ],
+ "text": {
+  "nWork": {
+   "ku": "کارەکان",
+   "en": "Work",
+   "ar": "الأعمال"
+  },
+  "nVideo": {
+   "ku": "ڤیدیۆ",
+   "en": "Video",
+   "ar": "فيديو"
+  },
+  "nSocial": {
+   "ku": "سۆشیال میدیا",
+   "en": "Social",
+   "ar": "سوشيال"
+  },
+  "nAbout": {
+   "ku": "دەربارە",
+   "en": "About",
+   "ar": "نبذة"
+  },
+  "nServ": {
+   "ku": "خزمەتگوزاری",
+   "en": "Services",
+   "ar": "الخدمات"
+  },
+  "nContact": {
+   "ku": "پەیوەندی",
+   "en": "Contact",
+   "ar": "تواصل"
+  },
+  "hire": {
+   "ku": "واتسئاپ",
+   "en": "WhatsApp",
+   "ar": "واتساب"
+  },
+  "seeWork": {
+   "ku": "بینینی کارەکان",
+   "en": "See the work",
+   "ar": "شاهد الأعمال"
+  },
+  "startProj": {
+   "ku": "دەستپێکردنی پڕۆژە",
+   "en": "Start a project",
+   "ar": "ابدأ مشروعاً"
+  },
+  "scroll": {
+   "ku": "بڕۆ خوارەوە",
+   "en": "Scroll",
+   "ar": "مرّر"
+  },
+  "view": {
+   "ku": "بینین",
+   "en": "View",
+   "ar": "عرض"
+  },
+  "play": {
+   "ku": "لێدان",
+   "en": "Play",
+   "ar": "تشغيل"
+  },
+  "reelT": {
+   "ku": "شۆریڵ",
+   "en": "Showreel",
+   "ar": "شوريل"
+  },
+  "reelL": {
+   "ku": "چەند کلیپێک لە ئەو ڤیدیۆیانەی بۆ براندەکان وێنەم گرتوون و مۆنتاژم کردوون.",
+   "en": "A cut of the films I have shot and edited for brands.",
+   "ar": "مقتطفات من الفيديوهات التي صوّرتها وأعددتها للعلامات التجارية."
+  },
+  "videoT": {
+   "ku": "ڤیدیۆگرافی",
+   "en": "Videography",
+   "ar": "تصوير الفيديو"
+  },
+  "videoL": {
+   "ku": "ڕیڵز و ڤیدیۆی ڕیکلامی بۆ چێشتخانە، کافێ، جیم، کڵینیک و کۆمپانیاکان. کلیک لە هەر ڤیدیۆیەک بکە بۆ سەیرکردنی بە دەنگەوە.",
+   "en": "Reels and promotional films for restaurants, cafés, gyms, clinics and companies. Tap any video to watch it with sound.",
+   "ar": "ريلز وفيديوهات ترويجية لمطاعم ومقاهٍ وصالات رياضية وعيادات وشركات. اضغط على أي فيديو لمشاهدته بالصوت."
+  },
+  "workT": {
+   "ku": "براندینگ و کەیس ستادی",
+   "en": "Branding & case studies",
+   "ar": "الهوية ودراسات الحالة"
+  },
+  "workL": {
+   "ku": "براندینگ، دیزاینی سۆشیال میدیا و چاپ بۆ چێشتخانە، کۆمپانیای خانووبەرە، ئاژانس و فرۆشگاکان.",
+   "en": "Branding, social media design and print for restaurants, real-estate firms, agencies and shops.",
+   "ar": "هوية بصرية وتصميم سوشيال ميديا وطباعة لمطاعم وشركات عقارات ووكالات ومتاجر."
+  },
+  "socialT": {
+   "ku": "دیزاینی سۆشیال میدیا",
+   "en": "Social media design",
+   "ar": "تصميم السوشيال ميديا"
+  },
+  "socialL": {
+   "ku": "پۆست و کەمپەین بۆ براندەکان — ڕابکێشە یان کلیک بکە بۆ بینینی گەورە.",
+   "en": "Posts and campaigns for brands — drag to browse, tap to enlarge.",
+   "ar": "منشورات وحملات للعلامات — اسحب للتصفح واضغط للتكبير."
+  },
+  "posts": {
+   "ku": "پۆست",
+   "en": "posts",
+   "ar": "منشور"
+  },
+  "videos": {
+   "ku": "ڤیدیۆ",
+   "en": "videos",
+   "ar": "فيديو"
+  },
+  "all": {
+   "ku": "هەموو",
+   "en": "All",
+   "ar": "الكل"
+  },
+  "catb": {
+   "ku": "براندینگ",
+   "en": "Branding",
+   "ar": "هوية"
+  },
+  "cats": {
+   "ku": "سۆشیال میدیا",
+   "en": "Social media",
+   "ar": "سوشيال ميديا"
+  },
+  "catp": {
+   "ku": "چاپ",
+   "en": "Print",
+   "ar": "طباعة"
+  },
+  "aboutT": {
+   "ku": "چیرۆک بە وێنە دەگێڕمەوە",
+   "en": "I tell stories in pictures",
+   "ar": "أروي القصص بالصورة"
+  },
+  "servT": {
+   "ku": "چی دەکەم",
+   "en": "What I do",
+   "ar": "ماذا أقدّم"
+  },
+  "procT": {
+   "ku": "چۆن کار دەکەین",
+   "en": "How we work",
+   "ar": "كيف نعمل"
+  },
+  "clientsT": {
+   "ku": "براندەکان کە کارم لەگەڵ کردوون",
+   "en": "Brands I have worked with",
+   "ar": "علامات عملت معها"
+  },
+  "cT": {
+   "ku": "با پێکەوە شتێکی جوان دروست بکەین",
+   "en": "Let's make something beautiful",
+   "ar": "لنصنع شيئاً جميلاً معاً"
+  },
+  "cL": {
+   "ku": "بۆ پڕۆژەی نوێ، بەڕێوەبردنی سۆشیال میدیا یان وێنەگرتنی ڤیدیۆ، ڕاستەوخۆ نامە بنێرە.",
+   "en": "For a new project, social media management or a video shoot, message me directly.",
+   "ar": "لمشروع جديد أو إدارة سوشيال ميديا أو تصوير فيديو، راسلني مباشرة."
+  },
+  "mq1": {
+   "ku": "با قسە بکەین",
+   "en": "LET'S TALK",
+   "ar": "لنتحدث"
+  },
+  "mq2": {
+   "ku": "با دروستی بکەین",
+   "en": "LET'S CREATE",
+   "ar": "لنبدع"
+  },
+  "fT": {
+   "ku": "کورتەی پڕۆژە",
+   "en": "Project brief",
+   "ar": "ملخص المشروع"
+  },
+  "fName": {
+   "ku": "ناوت",
+   "en": "Your name",
+   "ar": "اسمك"
+  },
+  "fServ": {
+   "ku": "خزمەتگوزاری",
+   "en": "Service",
+   "ar": "الخدمة"
+  },
+  "fMsg": {
+   "ku": "دەربارەی پڕۆژەکەت",
+   "en": "About your project",
+   "ar": "عن مشروعك"
+  },
+  "fSend": {
+   "ku": "ناردن لە واتسئاپ",
+   "en": "Send on WhatsApp",
+   "ar": "أرسل عبر واتساب"
+  },
+  "fNote": {
+   "ku": "نامەکەت لە واتسئاپ ئامادە دەکرێت؛ تەنها کلیک لە ناردن بکە.",
+   "en": "Your message opens ready in WhatsApp — just tap send.",
+   "ar": "ستُفتح رسالتك جاهزة في واتساب — فقط اضغط إرسال."
+  },
+  "waHi": {
+   "ku": "سڵاو سڤالا",
+   "en": "Hello Svala",
+   "ar": "مرحباً سڤالا"
+  },
+  "waName": {
+   "ku": "ناو",
+   "en": "Name",
+   "ar": "الاسم"
+  },
+  "waServ": {
+   "ku": "خزمەتگوزاری",
+   "en": "Service",
+   "ar": "الخدمة"
+  },
+  "waMsg": {
+   "ku": "پڕۆژە",
+   "en": "Project",
+   "ar": "المشروع"
+  },
+  "rights": {
+   "ku": "هەموو مافەکان پارێزراون",
+   "en": "All rights reserved",
+   "ar": "جميع الحقوق محفوظة"
+  },
+  "powered": {
+   "ku": "دروستکراوە لەلایەن",
+   "en": "Powered by",
+   "ar": "بواسطة"
+  },
+  "close": {
+   "ku": "داخستن",
+   "en": "Close",
+   "ar": "إغلاق"
+  },
+  "prev": {
+   "ku": "پێشوو",
+   "en": "Previous",
+   "ar": "السابق"
+  },
+  "next": {
+   "ku": "دواتر",
+   "en": "Next",
+   "ar": "التالي"
+  }
+ }
+}
