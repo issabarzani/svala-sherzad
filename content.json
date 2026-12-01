@@ -126,9 +126,9 @@
    "id": "baklava-inn-19",
    "client": "Baklava Inn",
    "title": {
-    "ku": "ڤیدیۆی 1",
+    "ku": "ڤیدیۆی ١",
     "en": "Video 1",
-    "ar": "فيديو 1"
+    "ar": "فيديو ١"
    },
    "src": "media/v/baklava-inn-19.mp4",
    "poster": "media/v/baklava-inn-19.webp",
@@ -139,9 +139,9 @@
    "id": "baklava-inn-28",
    "client": "Baklava Inn",
    "title": {
-    "ku": "ڤیدیۆی 2",
+    "ku": "ڤیدیۆی ٢",
     "en": "Video 2",
-    "ar": "فيديو 2"
+    "ar": "فيديو ٢"
    },
    "src": "media/v/baklava-inn-28.mp4",
    "poster": "media/v/baklava-inn-28.webp",
@@ -152,9 +152,9 @@
    "id": "baklava-inn-3a",
    "client": "Baklava Inn",
    "title": {
-    "ku": "ڤیدیۆی 3",
+    "ku": "ڤیدیۆی ٣",
     "en": "Video 3",
-    "ar": "فيديو 3"
+    "ar": "فيديو ٣"
    },
    "src": "media/v/baklava-inn-3a.mp4",
    "poster": "media/v/baklava-inn-3a.webp",
@@ -165,9 +165,9 @@
    "id": "baklava-inn-4a",
    "client": "Baklava Inn",
    "title": {
-    "ku": "ڤیدیۆی 4",
+    "ku": "ڤیدیۆی ٤",
     "en": "Video 4",
-    "ar": "فيديو 4"
+    "ar": "فيديو ٤"
    },
    "src": "media/v/baklava-inn-4a.mp4",
    "poster": "media/v/baklava-inn-4a.webp",
@@ -178,9 +178,9 @@
    "id": "eversol-1-oct-eversol",
    "client": "EverSol",
    "title": {
-    "ku": "ڤیدیۆی 1",
+    "ku": "ڤیدیۆی ١",
     "en": "Video 1",
-    "ar": "فيديو 1"
+    "ar": "فيديو ١"
    },
    "src": "media/v/eversol-1-oct-eversol.mp4",
    "poster": "media/v/eversol-1-oct-eversol.webp",
@@ -191,9 +191,9 @@
    "id": "devos-1a",
    "client": "Devos Kitchen",
    "title": {
-    "ku": "ڤیدیۆی 1",
+    "ku": "ڤیدیۆی ١",
     "en": "Video 1",
-    "ar": "فيديو 1"
+    "ar": "فيديو ١"
    },
    "src": "media/v/devos-1a.mp4",
    "poster": "media/v/devos-1a.webp",
@@ -204,9 +204,9 @@
    "id": "devos-2",
    "client": "Devos Kitchen",
    "title": {
-    "ku": "ڤیدیۆی 2",
+    "ku": "ڤیدیۆی ٢",
     "en": "Video 2",
-    "ar": "فيديو 2"
+    "ar": "فيديو ٢"
    },
    "src": "media/v/devos-2.mp4",
    "poster": "media/v/devos-2.webp",
@@ -217,9 +217,9 @@
    "id": "devos-3a",
    "client": "Devos Kitchen",
    "title": {
-    "ku": "ڤیدیۆی 3",
+    "ku": "ڤیدیۆی ٣",
     "en": "Video 3",
-    "ar": "فيديو 3"
+    "ar": "فيديو ٣"
    },
    "src": "media/v/devos-3a.mp4",
    "poster": "media/v/devos-3a.webp",
@@ -230,9 +230,9 @@
    "id": "antepli-2",
    "client": "Antepli Künefe",
    "title": {
-    "ku": "ڤیدیۆی 1",
+    "ku": "ڤیدیۆی ١",
     "en": "Video 1",
-    "ar": "فيديو 1"
+    "ar": "فيديو ١"
    },
    "src": "media/v/antepli-2.mp4",
    "poster": "media/v/antepli-2.webp",
@@ -243,9 +243,9 @@
    "id": "antepli-4a",
    "client": "Antepli Künefe",
    "title": {
-    "ku": "ڤیدیۆی 2",
+    "ku": "ڤیدیۆی ٢",
     "en": "Video 2",
-    "ar": "فيديو 2"
+    "ar": "فيديو ٢"
    },
    "src": "media/v/antepli-4a.mp4",
    "poster": "media/v/antepli-4a.webp",
@@ -256,9 +256,9 @@
    "id": "antepli-5a",
    "client": "Antepli Künefe",
    "title": {
-    "ku": "ڤیدیۆی 3",
+    "ku": "ڤیدیۆی ٣",
     "en": "Video 3",
-    "ar": "فيديو 3"
+    "ar": "فيديو ٣"
    },
    "src": "media/v/antepli-5a.mp4",
    "poster": "media/v/antepli-5a.webp",
@@ -269,9 +269,9 @@
    "id": "moroco-1-oct-moroco",
    "client": "Morocco",
    "title": {
-    "ku": "ڤیدیۆی 1",
+    "ku": "ڤیدیۆی ١",
     "en": "Video 1",
-    "ar": "فيديو 1"
+    "ar": "فيديو ١"
    },
    "src": "media/v/moroco-1-oct-moroco.mp4",
    "poster": "media/v/moroco-1-oct-moroco.webp",
@@ -282,9 +282,9 @@
    "id": "moroco-moroco-2-oct",
    "client": "Morocco",
    "title": {
-    "ku": "ڤیدیۆی 2",
+    "ku": "ڤیدیۆی ٢",
     "en": "Video 2",
-    "ar": "فيديو 2"
+    "ar": "فيديو ٢"
    },
    "src": "media/v/moroco-moroco-2-oct.mp4",
    "poster": "media/v/moroco-moroco-2-oct.webp",
@@ -295,9 +295,9 @@
    "id": "moroco-moroco-sep-4",
    "client": "Morocco",
    "title": {
-    "ku": "ڤیدیۆی 3",
+    "ku": "ڤیدیۆی ٣",
     "en": "Video 3",
-    "ar": "فيديو 3"
+    "ar": "فيديو ٣"
    },
    "src": "media/v/moroco-moroco-sep-4.mp4",
    "poster": "media/v/moroco-moroco-sep-4.webp",
@@ -308,9 +308,9 @@
    "id": "m-power-1",
    "client": "M Power Gym",
    "title": {
-    "ku": "ڤیدیۆی 1",
+    "ku": "ڤیدیۆی ١",
     "en": "Video 1",
-    "ar": "فيديو 1"
+    "ar": "فيديو ١"
    },
    "src": "media/v/m-power-1.mp4",
    "poster": "media/v/m-power-1.webp",
@@ -321,9 +321,9 @@
    "id": "m-power-video-16730",
    "client": "M Power Gym",
    "title": {
-    "ku": "ڤیدیۆی 2",
+    "ku": "ڤیدیۆی ٢",
     "en": "Video 2",
-    "ar": "فيديو 2"
+    "ar": "فيديو ٢"
    },
    "src": "media/v/m-power-video-16730.mp4",
    "poster": "media/v/m-power-video-16730.webp",
@@ -334,9 +334,9 @@
    "id": "best-climate-1b",
    "client": "Best Climate",
    "title": {
-    "ku": "ڤیدیۆی 1",
+    "ku": "ڤیدیۆی ١",
     "en": "Video 1",
-    "ar": "فيديو 1"
+    "ar": "فيديو ١"
    },
    "src": "media/v/best-climate-1b.mp4",
    "poster": "media/v/best-climate-1b.webp",
@@ -347,9 +347,9 @@
    "id": "best-climate-2a",
    "client": "Best Climate",
    "title": {
-    "ku": "ڤیدیۆی 2",
+    "ku": "ڤیدیۆی ٢",
     "en": "Video 2",
-    "ar": "فيديو 2"
+    "ar": "فيديو ٢"
    },
    "src": "media/v/best-climate-2a.mp4",
    "poster": "media/v/best-climate-2a.webp",
@@ -360,9 +360,9 @@
    "id": "adala-1-beauty-clinic-oct-a",
    "client": "Adala Beauty Clinic",
    "title": {
-    "ku": "ڤیدیۆی 1",
+    "ku": "ڤیدیۆی ١",
     "en": "Video 1",
-    "ar": "فيديو 1"
+    "ar": "فيديو ١"
    },
    "src": "media/v/adala-1-beauty-clinic-oct-a.mp4",
    "poster": "media/v/adala-1-beauty-clinic-oct-a.webp",
@@ -373,9 +373,9 @@
    "id": "ido-1-final",
    "client": "IDO",
    "title": {
-    "ku": "ڤیدیۆی 1",
+    "ku": "ڤیدیۆی ١",
     "en": "Video 1",
-    "ar": "فيديو 1"
+    "ar": "فيديو ١"
    },
    "src": "media/v/ido-1-final.mp4",
    "poster": "media/v/ido-1-final.webp",
@@ -386,9 +386,9 @@
    "id": "ido-2",
    "client": "IDO",
    "title": {
-    "ku": "ڤیدیۆی 2",
+    "ku": "ڤیدیۆی ٢",
     "en": "Video 2",
-    "ar": "فيديو 2"
+    "ar": "فيديو ٢"
    },
    "src": "media/v/ido-2.mp4",
    "poster": "media/v/ido-2.webp",
@@ -399,9 +399,9 @@
    "id": "ido-3",
    "client": "IDO",
    "title": {
-    "ku": "ڤیدیۆی 3",
+    "ku": "ڤیدیۆی ٣",
     "en": "Video 3",
-    "ar": "فيديو 3"
+    "ar": "فيديو ٣"
    },
    "src": "media/v/ido-3.mp4",
    "poster": "media/v/ido-3.webp",
@@ -412,9 +412,9 @@
    "id": "espresso-iraq-video-33894",
    "client": "Espresso Iraq",
    "title": {
-    "ku": "ڤیدیۆی 1",
+    "ku": "ڤیدیۆی ١",
     "en": "Video 1",
-    "ar": "فيديو 1"
+    "ar": "فيديو ١"
    },
    "src": "media/v/espresso-iraq-video-33894.mp4",
    "poster": "media/v/espresso-iraq-video-33894.webp",
@@ -1293,7 +1293,7 @@
    "ar": "شوريل"
   },
   "reelL": {
-   "ku": "چەند کلیپێک لە ئەو ڤیدیۆیانەی بۆ براندەکان وێنەم گرتوون و مۆنتاژم کردوون.",
+   "ku": "چەند کلیپێک لەو ڤیدیۆیانەی بۆ براندەکان وێنەم گرتوون و مۆنتاژم کردوون.",
    "en": "A cut of the films I have shot and edited for brands.",
    "ar": "مقتطفات من الفيديوهات التي صوّرتها وأعددتها للعلامات التجارية."
   },
@@ -1373,7 +1373,7 @@
    "ar": "كيف نعمل"
   },
   "clientsT": {
-   "ku": "براندەکان کە کارم لەگەڵ کردوون",
+   "ku": "ئەو براندانەی کارم لەگەڵ کردوون",
    "en": "Brands I have worked with",
    "ar": "علامات عملت معها"
   },
