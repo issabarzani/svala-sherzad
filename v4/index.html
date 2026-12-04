@@ -337,7 +337,7 @@ function draw(){
  const L=S.lang;
  document.querySelectorAll('#feed .cap').forEach(c=>c.textContent=P[+c.dataset.n][3][L]);
  $('#srow').innerHTML=SG.map(([c,img])=>`<button class="st" data-sc="${c}"><span class="ring"><span><img src="../assets/work/${P[img][0]}.webp" alt=""></span></span><small>${S.CAT[c][L]}</small></button>`).join('')+P.map((p,i)=>`<button class="st" data-n="${i}"><span class="ring"><span><img src="../assets/work/${p[0]}.webp" alt="" loading="lazy"></span></span><small>${p[1]}</small></button>`).join('');
- $('#pstats').innerHTML=`<div><b>${P.length}</b><span>${S.t('posts')}</span></div><div><b>2020</b><span>${S.t('st2')}</span></div><div><b>3</b><span>${S.t('st3')}</span></div>`;
+ $('#pstats').innerHTML=`<div><b>${P.length}</b><span>${S.t('posts')}</span></div><div><b>2018</b><span>${S.t('st2')}</span></div><div><b>3</b><span>${S.t('st3')}</span></div>`;
  $('#ptabs').innerHTML=['all','b','s','p'].map(c=>`<button role="tab" data-f="${c}" aria-selected="${c===F}">${c==='all'?gridI:''}${S.CAT[c][L]}</button>`).join('')+'<span class="ul" id="ul"></span>';
  $('#pg').innerHTML=P.map((p,i)=>`<button class="cell" data-n="${i}" data-c="${p[2]}"${F!=='all'&&F!==p[2]?' hidden':''}><img src="../assets/work/${p[0]}.webp" alt="${p[1]}" loading="lazy"><span class="ic">${stackI}</span><span class="ov"><span><b>${p[1]}</b><small>${p[3][L]}</small></span></span></button>`).join('');
  $('#car').innerHTML=S.STEPS.map((s,k)=>`<div class="pc"><span class="ix">${k+1}</span><div><b>${s[L][0]}</b><p>${s[L][1]}</p></div></div>`).join('');
