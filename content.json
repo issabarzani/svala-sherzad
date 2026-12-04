@@ -2,16 +2,17 @@
  "version": 1,
  "meta": {
   "title": {
-   "ku": "سڤالا شێرزاد — پسپۆڕی سۆشیال میدیا و ڤیدیۆگرافەر",
-   "en": "Svala Sherzad — Social Media Specialist & Videographer",
-   "ar": "سڤالا شيرزاد — أخصائية سوشيال ميديا ومصورة فيديو"
+   "ku": "سڤالا شێرزاد · Svala Sherzad — پسپۆڕی سۆشیال میدیا، دیزاینەر و ڤیدیۆگرافەر لە هەولێر",
+   "en": "Svala Sherzad · سڤالا شێرزاد — Social Media Specialist, Designer & Videographer in Erbil",
+   "ar": "سفالا شيرزاد · Svala Sherzad — أخصائية سوشيال ميديا ومصممة ومصورة فيديو في أربيل"
   },
   "description": {
-   "ku": "پۆرتفۆلیۆی سڤالا شێرزاد: براندینگ، دیزاینی سۆشیال میدیا و ڤیدیۆی بازرگانی لە هەولێر.",
-   "en": "Svala Sherzad portfolio: branding, social media design and commercial video from Erbil.",
-   "ar": "أعمال سڤالا شيرزاد: هوية بصرية وتصميم سوشيال ميديا وفيديو تجاري من أربيل."
+   "ku": "سڤالا شێرزاد (Svala Sherzad) پسپۆڕی سۆشیال میدیا، دیزاینەری گرافیک و ڤیدیۆگرافەرە لە هەولێر: براندینگ، دیزاینی پۆست و ڤیدیۆی بازرگانی بۆ براندەکان.",
+   "en": "Svala Sherzad (سڤالا شێرزاد) is a social media specialist, graphic designer and videographer in Erbil, Kurdistan: branding, social media design and commercial video for brands.",
+   "ar": "سفالا شيرزاد (Svala Sherzad) أخصائية سوشيال ميديا ومصممة جرافيك ومصورة فيديو في أربيل: هوية بصرية وتصميم منشورات وفيديو تجاري للعلامات."
   },
-  "ogImage": "media/og.jpg"
+  "ogImage": "media/og.jpg",
+  "keywords": "Svala Sherzad, سڤالا شێرزاد, سفالا شيرزاد, social media specialist Erbil, graphic designer Erbil, videographer Erbil, دیزاینەر هەولێر, ڤیدیۆگرافەر هەولێر"
  },
  "theme": {
   "bg": "#0e0409",
@@ -1473,5 +1474,5 @@
    "ar": "التالي"
   }
  },
- "build": "2026-12-04"
+ "build": "2026-12-04b"
 }

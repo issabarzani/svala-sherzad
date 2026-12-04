@@ -11,3 +11,15 @@
   X-Robots-Tag: noindex
 /media/*
   Cache-Control: public, max-age=2592000
+/versions/*
+  X-Robots-Tag: noindex
+/v1/*
+  X-Robots-Tag: noindex
+/v2/*
+  X-Robots-Tag: noindex
+/v3/*
+  X-Robots-Tag: noindex
+/v4/*
+  X-Robots-Tag: noindex
+/sitemap.xml
+  Cache-Control: no-cache
