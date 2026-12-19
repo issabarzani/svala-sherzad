@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>داشبۆردی ماڵپەڕی سڤالا</title>
+<title>داشبۆردی ماڵپەڕی سڤاڵە</title>
 <link rel="icon" href="../assets/mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -126,7 +126,7 @@ textarea.in{min-height:84px;resize:vertical;line-height:1.7}
 <section class="login" id="login">
   <form class="lcard" id="lform">
     <div class="mk"><img src="../assets/mark.png" alt=""></div>
-    <h1>داشبۆردی ماڵپەڕی سڤالا</h1>
+    <h1>داشبۆردی ماڵپەڕی سڤاڵە</h1>
     <p>بۆ گۆڕینی دەق، وێنە، ڤیدیۆ و هەموو بەشەکانی ماڵپەڕەکە.</p>
     <input type="password" id="pw" placeholder="وشەی نهێنی" autocomplete="current-password" required>
     <button class="btn p" type="submit" id="lbtn">چوونەژوورەوە</button>
@@ -223,7 +223,7 @@ const SEC=[
  {id:'videos',n:'ڤیدیۆکان',count:()=>(C.videos||[]).length,h:'ڤیدیۆ (MP4، تا ٢٥ مێگابایت) ئەپلۆد بکە. ئەوانەی «شۆریڵ»یان لەسەرە لە مۆبایلەکەی بەشی شۆریڵدا دەردەکەون.',cards:[{f:[{k:'videos',t:'list',thumb:it=>it.poster,title:it=>it.client+' · '+L(it.title),sub:it=>it.featured?'شۆریڵ':'',add:()=>({id:'v'+Date.now(),client:'',title:{ku:'',en:'',ar:''},src:'',poster:'',featured:false,show:true}),f:[TX('client','ناوی کڵاینت / براند'),I18('title','ناونیشانی ڤیدیۆ'),VD('src','فایلی ڤیدیۆ'),IM('poster','وێنەی پۆستەر','ئەگەر ڤیدیۆ ئەپلۆد بکەیت، خۆکارانە دروست دەبێت'),BO('featured','لە شۆریڵدا پیشانی بدە'),BO('show','پیشاندان لە ماڵپەڕ')]}]}]},
  {id:'projects',n:'کەیس ستادییەکان',count:()=>(C.projects||[]).length,h:'پڕۆژەکانی تایملاینی براندینگ. وێنەی «تەواو» ئەو وێنە درێژەیە کە لە کاتی کلیککردن دەکرێتەوە.',cards:[{f:[{k:'projects',t:'list',thumb:it=>it.cover,title:it=>it.title,sub:it=>({b:'براندینگ',s:'سۆشیال میدیا',p:'چاپ'})[it.cat]||'',add:()=>({id:'p'+Date.now(),title:'',cat:'b',desc:{ku:'',en:'',ar:''},cover:'',full:'',show:true}),f:[TX('title','ناوی پڕۆژە'),{k:'cat',t:'select',l:'جۆر',o:[['b','براندینگ'],['s','سۆشیال میدیا'],['p','چاپ']]},I18('desc','کورتە'),IM('cover','وێنەی بەرگ (٤:٣)'),IM('full','وێنەی تەواو (کەیس ستادی)'),BO('show','پیشاندان لە ماڵپەڕ')]}]}]},
  {id:'social',n:'دیزاینی سۆشیال',count:()=>(C.social||[]).length,h:'هەر براندێک ڕیزێکی پۆستی هەیە. وێنەکان ڕابکێشە بۆ ڕیزکردن یان ئەپلۆدی نوێ بکە.',cards:[{f:[{k:'social',t:'list',thumb:it=>it.images&&it.images[0]&&(it.images[0].thumb||it.images[0].src),title:it=>it.brand,sub:it=>(it.images||[]).length+' پۆست',add:()=>({id:'s'+Date.now(),brand:'',desc:{ku:'',en:'',ar:''},show:true,images:[]}),f:[TX('brand','ناوی براند'),I18('desc','کورتە'),{k:'images',t:'gallery',l:'پۆستەکان'},BO('show','پیشاندان لە ماڵپەڕ')]}]}]},
- {id:'about',n:'دەربارە',h:'ژیاننامە، وێنە و زمانەکان.',cards:[{t:'ژیاننامە',f:[AR('about.bio1','بەشی یەکەم (گەورە)'),AR('about.bio2','بەشی دووەم'),IM('about.photo','وێنەی سڤالا','ئەگەر بەتاڵ بێت لۆگۆکە پیشان دەدرێت')]},{t:'زمانەکان',f:[{k:'about.languages',t:'list',title:it=>L(it.name)+' — '+it.pct+'%',add:()=>({name:{ku:'',en:'',ar:''},level:{ku:'',en:'',ar:''},pct:50}),f:[I18('name','زمان'),I18('level','ئاست'),NU('pct','ڕێژە (٠ تا ١٠٠)')]}]}]},
+ {id:'about',n:'دەربارە',h:'ژیاننامە، وێنە و زمانەکان.',cards:[{t:'ژیاننامە',f:[AR('about.bio1','بەشی یەکەم (گەورە)'),AR('about.bio2','بەشی دووەم'),IM('about.photo','وێنەی سڤاڵە','ئەگەر بەتاڵ بێت لۆگۆکە پیشان دەدرێت')]},{t:'زمانەکان',f:[{k:'about.languages',t:'list',title:it=>L(it.name)+' — '+it.pct+'%',add:()=>({name:{ku:'',en:'',ar:''},level:{ku:'',en:'',ar:''},pct:50}),f:[I18('name','زمان'),I18('level','ئاست'),NU('pct','ڕێژە (٠ تا ١٠٠)')]}]}]},
  {id:'services',n:'خزمەتگوزاری',count:()=>(C.services||[]).length,h:'خزمەتگوزارییەکان و هەنگاوەکانی کارکردن.',cards:[{t:'خزمەتگوزارییەکان',f:[{k:'services',t:'list',title:it=>L(it.title),add:()=>({icon:ICONS['ئەستێرە'],title:{ku:'',en:'',ar:''},text:{ku:'',en:'',ar:''}}),f:[I18('title','ناو'),AR('text','وەسف'),{k:'icon',t:'icon',l:'ئایکۆن'}]}]},{t:'هەنگاوەکانی کارکردن',f:[{k:'steps',t:'list',title:it=>L(it.title),add:()=>({title:{ku:'',en:'',ar:''},text:{ku:'',en:'',ar:''}}),f:[I18('title','ناو'),I18('text','وەسف')]}]}]},
  {id:'clients',n:'براندەکان',count:()=>(C.clients||[]).length,h:'ناوی ئەو براندانەی لە شریتی جووڵاودا دەردەکەون.',cards:[{f:[{k:'clients',t:'tags',l:'براندەکان'}]}]},
  {id:'text',n:'دەقەکانی ماڵپەڕ',h:'هەموو سەردێڕ و دوگمە و نووسینە بچووکەکانی ماڵپەڕ بە سێ زمان.',cards:[{f:[{t:'textdict'}]}]},
