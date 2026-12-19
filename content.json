@@ -98,7 +98,7 @@
    }
   },
   {
-   "value": "23",
+   "value": "26",
    "label": {
     "ku": "ڤیدیۆی کڵاینت",
     "en": "client videos",
@@ -419,6 +419,45 @@
    },
    "src": "media/v/espresso-iraq-video-33894.mp4",
    "poster": "media/v/espresso-iraq-video-33894.webp",
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "dr-ahmed-1",
+   "client": "Dr. Ahmed",
+   "title": {
+    "ku": "ڤیدیۆی ١",
+    "en": "Video 1",
+    "ar": "فيديو ١"
+   },
+   "src": "media/v/dr-ahmed-1.mp4",
+   "poster": "media/v/dr-ahmed-1.webp",
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "dr-ahmed-2",
+   "client": "Dr. Ahmed",
+   "title": {
+    "ku": "ڤیدیۆی ٢",
+    "en": "Video 2",
+    "ar": "فيديو ٢"
+   },
+   "src": "media/v/dr-ahmed-2.mp4",
+   "poster": "media/v/dr-ahmed-2.webp",
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "dr-ahmed-3",
+   "client": "Dr. Ahmed",
+   "title": {
+    "ku": "ڤیدیۆی ٣",
+    "en": "Video 3",
+    "ar": "فيديو ٣"
+   },
+   "src": "media/v/dr-ahmed-3.mp4",
+   "poster": "media/v/dr-ahmed-3.webp",
    "featured": false,
    "show": true
   }
