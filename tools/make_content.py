@@ -88,18 +88,18 @@ text = {
  'fT': L('کورتەی پڕۆژە','Project brief','ملخص المشروع'), 'fName': L('ناوت','Your name','اسمك'), 'fServ': L('خزمەتگوزاری','Service','الخدمة'),
  'fMsg': L('دەربارەی پڕۆژەکەت','About your project','عن مشروعك'), 'fSend': L('ناردن لە واتسئاپ','Send on WhatsApp','أرسل عبر واتساب'),
  'fNote': L('نامەکەت لە واتسئاپ ئامادە دەکرێت؛ تەنها کلیک لە ناردن بکە.','Your message opens ready in WhatsApp — just tap send.','ستُفتح رسالتك جاهزة في واتساب — فقط اضغط إرسال.'),
- 'waHi': L('سڵاو سڤالا','Hello Svala','مرحباً سڤالا'), 'waName': L('ناو','Name','الاسم'), 'waServ': L('خزمەتگوزاری','Service','الخدمة'), 'waMsg': L('پڕۆژە','Project','المشروع'),
+ 'waHi': L('سڵاو سڤاڵە','Hello Svala','مرحباً سڤاڵە'), 'waName': L('ناو','Name','الاسم'), 'waServ': L('خزمەتگوزاری','Service','الخدمة'), 'waMsg': L('پڕۆژە','Project','المشروع'),
  'rights': L('هەموو مافەکان پارێزراون','All rights reserved','جميع الحقوق محفوظة'), 'powered': L('دروستکراوە لەلایەن','Powered by','بواسطة'),
  'close': L('داخستن','Close','إغلاق'), 'prev': L('پێشوو','Previous','السابق'), 'next': L('دواتر','Next','التالي'),
 }
 
 content = {
  'version': 1, 'build': '2026-12-02b',
- 'meta': {'title': L('سڤالا شێرزاد — پسپۆڕی سۆشیال میدیا و ڤیدیۆگرافەر','Svala Sherzad — Social Media Specialist & Videographer','سڤالا شيرزاد — أخصائية سوشيال ميديا ومصورة فيديو'),
-          'description': L('پۆرتفۆلیۆی سڤالا شێرزاد: براندینگ، دیزاینی سۆشیال میدیا و ڤیدیۆی بازرگانی لە هەولێر.','Svala Sherzad portfolio: branding, social media design and commercial video from Erbil.','أعمال سڤالا شيرزاد: هوية بصرية وتصميم سوشيال ميديا وفيديو تجاري من أربيل.'),
-          'ogImage': 'media/og.jpg', 'keywords': 'Svala Sherzad, سڤالا شێرزاد, سفالا شيرزاد, social media specialist Erbil, graphic designer Erbil, videographer Erbil, دیزاینەر هەولێر, ڤیدیۆگرافەر هەولێر'},
+ 'meta': {'title': L('سڤاڵە شێرزاد — پسپۆڕی سۆشیال میدیا و ڤیدیۆگرافەر','Svala Sherzad — Social Media Specialist & Videographer','سڤاڵە شيرزاد — أخصائية سوشيال ميديا ومصورة فيديو'),
+          'description': L('پۆرتفۆلیۆی سڤاڵە شێرزاد: براندینگ، دیزاینی سۆشیال میدیا و ڤیدیۆی بازرگانی لە هەولێر.','Svala Sherzad portfolio: branding, social media design and commercial video from Erbil.','أعمال سڤاڵە شيرزاد: هوية بصرية وتصميم سوشيال ميديا وفيديو تجاري من أربيل.'),
+          'ogImage': 'media/og.jpg', 'keywords': 'Svala Sherzad, سڤاڵە شێرزاد, سفالا شيرزاد, social media specialist Erbil, graphic designer Erbil, videographer Erbil, دیزاینەر هەولێر, ڤیدیۆگرافەر هەولێر'},
  'theme': {'bg': '#0e0409', 'surface': '#1a0911', 'ink': '#f3eef1', 'mute': '#a8939e', 'accent': '#ff3370', 'accent2': '#7a0a3e', 'grain': True, 'cursor': True, 'preloader': True},
- 'brand': {'first': L('سڤالا','Svala','سڤالا'), 'last': L('شێرزاد','Sherzad','شيرزاد'), 'logo': 'assets/mark-hd.png',
+ 'brand': {'first': L('سڤاڵە','Svala','سڤاڵە'), 'last': L('شێرزاد','Sherzad','شيرزاد'), 'logo': 'assets/mark-hd.png',
            'role': L('پسپۆڕی سۆشیال میدیا · دیزاینەر · ڤیدیۆگرافەر','Social Media Specialist · Designer · Videographer','أخصائية سوشيال ميديا · مصممة · مصورة فيديو'),
            'lead': L('لە هەولێرەوە، ناسنامەی براندەکان دەگۆڕم بۆ ناوەڕۆکی بینراو کە خەڵک ڕادەگرێت — لە پۆستی سۆشیال میدیاوە تا ڤیدیۆی بازرگانی و براندینگی تەواو.','From Erbil, I turn brand identities into visual content people stop for — from social posts to commercial video and complete branding.','من أربيل، أحوّل هويات العلامات التجارية إلى محتوى بصري يلفت الانتباه — من منشورات السوشيال ميديا إلى الفيديو التجاري والهوية الكاملة.'),
            'city': L('هەولێر، کوردستان','Erbil, Kurdistan','أربيل، كردستان')},

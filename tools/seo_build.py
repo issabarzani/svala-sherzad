@@ -16,8 +16,8 @@ C = json.load(open(os.path.join(ROOT, 'content.json'), encoding='utf-8'))
 e = lambda s: html.escape(str(s or ''), quote=True)
 U = lambda p: p if re.match(r'^https?://', p or '') else SITE_URL + '/' + (p or '').lstrip('./')
 
-NAME_EN, NAME_KU, NAME_AR = 'Svala Sherzad', 'سڤالا شێرزاد', 'سفالا شيرزاد'
-ALT_NAMES = [NAME_KU, NAME_AR, 'سڤالا شيرزاد', 'Svala Shirzad', 'Svala Sherzad Designer', 'svala_sherzad', 'svaladesign', 'Svala Designer Erbil']
+NAME_EN, NAME_KU, NAME_AR = 'Svala Sherzad', 'سڤاڵە شێرزاد', 'سفالا شيرزاد'
+ALT_NAMES = [NAME_KU, NAME_AR, 'سڤالا شێرزاد', 'سڤالا شيرزاد', 'Svala Shirzad', 'Svala Sherzad Designer', 'svala_sherzad', 'svaladesign', 'Svala Designer Erbil']
 ROLE_EN = 'Social Media Specialist, Graphic Designer & Videographer'
 ct = C.get('contact', {})
 same_as = [u for u in [ct.get('instagram'), ct.get('behance'), ct.get('linkedin'), ct.get('telegram'), ct.get('tiktok'), ct.get('facebook'), ct.get('youtube')] if u]
